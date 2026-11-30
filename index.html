@@ -24,11 +24,22 @@
         nav {
             background: #101d29;
             border: 1px solid #168b9f;
-            padding: 20px;
+            padding: 15px 20px;
             border-radius: 15px;
             position: sticky;
             top: 10px;
             z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
         }
 
         nav a {
@@ -40,6 +51,25 @@
 
         nav a:hover {
             color: white;
+        }
+
+        .download-btn {
+            margin-left: auto;
+            background: #22c55e;
+            color: #06121a;
+            padding: 13px 18px;
+            border-radius: 10px;
+            font-weight: bold;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: 0.3s;
+            box-shadow: 0 0 12px #16a34a;
+        }
+
+        .download-btn:hover {
+            background: #86efac;
+            color: #06121a;
+            transform: scale(1.05);
         }
 
         .logo {
@@ -97,9 +127,21 @@
         }
 
         @media (max-width: 600px) {
+            nav {
+                flex-wrap: wrap;
+            }
+
+            .nav-links {
+                width: 100%;
+            }
+
             nav a {
                 display: inline-block;
                 margin: 8px;
+            }
+
+            .download-btn {
+                margin: 10px auto 0;
             }
 
             h1 {
@@ -112,9 +154,18 @@
 <body>
 
     <nav>
-        <a href="#anasayfa">Ana Sayfa</a>
-        <a href="#ozellikler">Özellikler</a>
-        <a href="#kurallar">Kurallar</a>
+        <div class="nav-links">
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#ozellikler">Özellikler</a>
+            <a href="#kurallar">Kurallar</a>
+        </div>
+
+        <a class="download-btn"
+           href="https://drive.google.com/file/d/1acdAyRsSBRi__dR_xAtoLDiVdhOn-kYe/view?usp=sharing"
+           target="_blank"
+           rel="noopener noreferrer">
+            ⬇ Pando Party Oyununu İndir
+        </a>
     </nav>
 
     <!-- PANDOSMP LOGOSU -->
